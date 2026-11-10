@@ -30,8 +30,18 @@
 
 .header__phones {
 	position: absolute;
-	top: 0px;
-	right: 0px;
+	transform: rotate(-12deg);
+}
+
+.column_left {
+	top: -70px;
+	right: 15%;
+}
+
+.column_right {
+	top: 0;
+	right: -3%;
+	
 }
 
 .header__top {
