@@ -30,18 +30,28 @@
 
 .header__phones {
 	position: absolute;
-	transform: rotate(-12deg);
+	transform: rotate(-16deg);
+	z-index: 1;
+}
+
+.header__top {
+	position: relative;
+	z-index: 2;
+}
+
+.header__hero {
+	position: relative;
+	z-index: 2;
 }
 
 .column_left {
-	top: -70px;
-	right: 15%;
+	top: -620px;
+	right: 20%;
 }
 
 .column_right {
-	top: 0;
-	right: -3%;
-	
+	top: -620px;
+	right: 7%;
 }
 
 .header__top {
@@ -236,6 +246,10 @@
 	opacity: 0.7;
 }
 
+/* -------------------------development------------------- */
+
+
+
 /* --------------------------footer------------------------ */
 
 .footer {
@@ -300,3 +314,10 @@
 .footer__world img {
 	margin-right: 12px;
 }
+
+/* ====================================== */
+/* ====================================== */
+/* ====================================== */
+/* ====================================== */
+/* ====================================== */
+/* ====================================== */
