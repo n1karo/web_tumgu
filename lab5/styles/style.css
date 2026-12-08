@@ -195,7 +195,9 @@
 }
 
 .header__phones {
+	display: block;
 	width: 340px;
+	height: auto;
 	max-width: none;
 	flex-shrink: 0;
 }
@@ -207,8 +209,6 @@
 .column_left {
 	margin-top: 220px;
 }
-
-
 
 /* ========================= development ================================ */
 
@@ -223,6 +223,7 @@
 
 .development__left {
 	width: 477px;
+	min-width: 0;
 	display: flex;
 	flex-direction: column;
 	gap: 32px;
@@ -256,6 +257,10 @@
 	color: #344054;
 }
 
+.development__right {
+	min-width: 0;
+}
+
 .development__list {
 	display: flex;
 	flex-direction: column;
@@ -272,7 +277,6 @@
 .development__item a:hover {
 	color: #2d66ee;
 }
-
 
 /* ========================= footer ================================ */
 
@@ -334,12 +338,7 @@
 	gap: 12px;
 }
 
-
-/* ============================================== */
-/* ============================================== */
-/* ============================================== */
-/* ============================================== */
-/* ============================================== */
+/* ========================= Адаптив ================================ */
 
 @media (max-width: 1200px) {
 	.header__background {
@@ -382,6 +381,7 @@
 		position: relative;
 		height: 90px;
 		margin: 0;
+		padding: 0 16px;
 	}
 
 	.header__name {
@@ -502,7 +502,7 @@
 
 	.header__top {
 		top: 16px;
-		width: 100%;
+		width: calc(100% - 32px);
 		max-width: 100%;
 	}
 
@@ -533,6 +533,7 @@
 	.header__form--item {
 		width: 224px;
 		max-width: 100%;
+		flex: none;
 	}
 
 	.development {
@@ -623,6 +624,10 @@
 		margin-top: 500px;
 	}
 
+	.header__form--item {
+		width: 100%;
+	}
+
 	.development__inner {
 		flex-direction: column;
 	}
@@ -676,6 +681,7 @@
 
 	.header__hero--callback {
 		margin-top: 540px;
+		padding: 24px 16px;
 	}
 
 	.menu {
