@@ -1,0 +1,105 @@
+@use "variables" as *;
+
+/* ========================= industries ================================ */
+
+.industries {
+	padding: 80px 0 108px;
+	background: $gray;
+
+	&__inner {
+		display: flex;
+		flex-direction: column;
+		gap: 24px;
+	}
+
+	&__title {
+		font-size: 36px;
+		font-weight: 700;
+		line-height: 1.44;
+
+		& span {
+			color: $accent;
+		}
+	}
+
+	&__content {
+		display: grid;
+		grid-template-columns: repeat(3, 1fr);
+		gap: 40px;
+	}
+
+	&__list {
+		display: flex;
+		flex-direction: column;
+		gap: 16px;
+	}
+
+	&__item {
+		display: flex;
+		align-items: center;
+		gap: 16px;
+		font-size: 16px;
+		line-height: 24px;
+
+		& img {
+			width: 40px;
+			height: 40px;
+			flex-shrink: 0;
+		}
+	}
+}
+
+/* ========================= Адаптив ================================ */
+
+@media (max-width: 1200px) {
+	.industries {
+		&__content {
+			gap: 24px;
+		}
+	}
+}
+
+@media (max-width: 768px) {
+	.industries {
+		padding: 32px 0 16px;
+
+		&__title {
+			font-size: 28px;
+		}
+
+		&__content {
+			grid-template-columns: repeat(2, minmax(0, 1fr));
+			gap: 16px;
+		}
+
+		&__list {
+			display: contents;
+
+			&:nth-child(1) .industries__item {
+				grid-column: 1;
+			}
+
+			&:nth-child(2) .industries__item {
+				grid-column: 2;
+			}
+
+			&:nth-child(3) .industries__item {
+				grid-column: auto;
+			}
+		}
+
+		&__content {
+			grid-auto-flow: row dense;
+		}
+	}
+}
+
+@media (max-width: 425px) {
+	.industries {
+		&__item {
+			font-size: 14px;
+			line-height: 22px;
+			gap: 16px;
+		}
+	}
+}

@@ -1,0 +1,31 @@
+@use "variables" as *;
+
+* {
+	box-sizing: border-box;
+}
+
+.body {
+	font-family: "Inter", sans-serif;
+	color: $dark;
+	margin: 0;
+}
+
+.container {
+	max-width: 1139px;
+	margin: 0 auto;
+	padding: 0 15px;
+}
+
+/* Адаптив */
+
+@media (max-width: 768px) {
+	.container {
+		padding: 0 32px;
+	}
+}
+
+@media (max-width: 600px) {
+	.container {
+		padding: 0 16px;
+	}
+}

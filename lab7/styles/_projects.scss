@@ -1,0 +1,352 @@
+@use "variables" as *;
+
+/* ========================= projects ================================ */
+
+.projects {
+	padding: 0 0 64px;
+	background: $gray;
+
+	&__inner {
+		display: flex;
+		flex-direction: column;
+		gap: 48px;
+	}
+
+	&__heading {
+		display: flex;
+		flex-direction: column;
+		gap: 24px;
+	}
+
+	&__title {
+		font-size: 36px;
+		font-weight: 700;
+		line-height: 1.44;
+	}
+
+	&__text {
+		max-width: 600px;
+		font-size: 15px;
+		line-height: 20px;
+	}
+
+	&__top {
+		display: flex;
+		align-items: center;
+		justify-content: space-between;
+		gap: 24px;
+	}
+
+	&__list {
+		display: flex;
+		align-items: center;
+		gap: 32px;
+		padding: 0 16px;
+	}
+
+	&__item button {
+		position: relative;
+		padding: 8px 0;
+		font-family: inherit;
+		font-size: 16px;
+		color: $dark;
+		background: transparent;
+		border: none;
+		white-space: nowrap;
+		cursor: pointer;
+
+		&::after {
+			content: "";
+			position: absolute;
+			left: 0;
+			bottom: 0;
+			width: 0;
+			height: 1px;
+			background: $blue;
+			transition: width 0.3s ease;
+		}
+
+		&:hover::after,
+		&.active::after {
+			width: 100%;
+		}
+	}
+
+	&__button {
+		padding: 12px 24px;
+		background: $blue;
+		color: $white;
+		border-radius: 8px;
+		font-size: 14px;
+		font-weight: 500;
+		white-space: nowrap;
+	}
+
+	&__content {
+		display: flex;
+		align-items: flex-start;
+		justify-content: space-between;
+		gap: 48px;
+	}
+
+	&__left {
+		width: 550px;
+		display: flex;
+		flex-direction: column;
+		gap: 40px;
+	}
+
+	&__name {
+		font-size: 36px;
+		font-weight: 700;
+		line-height: 1.44;
+	}
+
+	&__description {
+		font-size: 15px;
+		line-height: 20px;
+	}
+
+	&__services {
+		font-size: 16px;
+		line-height: 24px;
+		color: #344054;
+
+		& span {
+			color: $blue;
+		}
+	}
+
+	&__info {
+		display: flex;
+		align-items: center;
+		gap: 32px;
+	}
+
+	&__info--item {
+		display: flex;
+		align-items: center;
+		gap: 8px;
+		font-size: 14px;
+
+		& img {
+			width: 24px;
+			height: 24px;
+		}
+	}
+
+	&__stats {
+		display: flex;
+		gap: 48px;
+	}
+
+	&__stats--item {
+		display: flex;
+		flex-direction: column;
+		gap: 8px;
+	}
+
+	&__stats--value {
+		font-size: 24px;
+		font-weight: 700;
+		line-height: 32px;
+	}
+
+	&__stats--label {
+		font-size: 12px;
+		line-height: 18px;
+		color: #667085;
+	}
+
+	&__stores {
+		display: flex;
+		align-items: center;
+		gap: 16px;
+
+		& img {
+			display: block;
+			height: 40px;
+			width: auto;
+		}
+	}
+
+	&__right {
+		flex: 1;
+		min-width: 0;
+	}
+
+	&__image {
+		display: block;
+		width: 100%;
+		height: auto;
+	}
+}
+
+/* ========================= Адаптив ================================ */
+
+@media (max-width: 1200px) {
+	.projects {
+		&__list {
+			gap: 24px;
+			padding: 0;
+		}
+
+		&__top {
+			gap: 16px;
+		}
+
+		&__content {
+			gap: 24px;
+		}
+
+		&__left {
+			width: 50%;
+		}
+	}
+}
+
+@media (max-width: 1000px) {
+	.projects {
+		&__inner {
+			position: relative;
+		}
+
+		&__list {
+			gap: 24px;
+			flex-wrap: wrap;
+		}
+
+		&__button {
+			position: absolute;
+			right: 0;
+			top: 0;
+		}
+
+		&__content {
+			position: relative;
+		}
+	}
+}
+
+@media (max-width: 768px) {
+	.projects {
+		padding: 32px 0 48px;
+
+		&__inner {
+			display: grid;
+			grid-template-columns: 1fr;
+			gap: 32px;
+		}
+
+		&__title,
+		&__name {
+			font-size: 28px;
+		}
+
+		&__text {
+			max-width: 450px;
+		}
+
+		&__top {
+			display: contents;
+		}
+
+		&__list {
+			gap: 24px;
+			padding: 0 16px;
+		}
+
+		&__item button {
+			font-size: 14px;
+		}
+
+		&__button {
+			position: static;
+			grid-row: 3;
+			grid-column: 1;
+			justify-self: end;
+			align-self: start;
+			z-index: 2;
+		}
+
+		&__content {
+			grid-row: 3;
+			grid-column: 1;
+			gap: 0;
+		}
+
+		&__left {
+			width: 65%;
+			gap: 32px;
+		}
+
+		&__right {
+			position: absolute;
+			right: 0;
+			bottom: 24px;
+			width: 50%;
+		}
+
+		&__description {
+			max-width: 440px;
+		}
+
+		&__services {
+			font-size: 14px;
+		}
+
+		&__stats {
+			gap: 40px;
+		}
+	}
+}
+
+@media (max-width: 600px) {
+	.projects {
+		padding: 32px 0 64px;
+
+		&__inner {
+			gap: 24px;
+		}
+
+		&__heading {
+			gap: 24px;
+		}
+
+		&__list {
+			padding: 0;
+			gap: 8px 20px;
+		}
+
+		&__content {
+			grid-row: 3;
+			display: flex;
+			flex-direction: column-reverse;
+			gap: 32px;
+		}
+
+		&__right {
+			position: static;
+			width: 100%;
+		}
+
+		&__left {
+			width: 100%;
+			gap: 24px;
+		}
+
+		&__button {
+			grid-row: 4;
+			justify-self: center;
+			padding: 12px 48px;
+		}
+
+		&__description {
+			max-width: 100%;
+		}
+
+		&__stores {
+			gap: 24px;
+		}
+	}
+}

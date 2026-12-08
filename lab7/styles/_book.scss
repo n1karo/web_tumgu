@@ -1,0 +1,195 @@
+@use "variables" as *;
+
+/* ========================= book ================================ */
+
+.book {
+	padding: 40px 0;
+	background: #285cec url("../img/discuss/background.jpg") center / cover
+		no-repeat;
+
+	&__inner {
+		display: grid;
+		grid-template-columns: repeat(2, minmax(0, 1fr));
+		column-gap: 48px;
+		row-gap: 32px;
+		align-items: center;
+	}
+
+	&__title {
+		font-size: 36px;
+		font-weight: 700;
+		line-height: 1.44;
+		color: $white;
+	}
+
+	&__picture {
+		grid-column: 2;
+		grid-row: 1 / 3;
+		display: flex;
+		justify-content: center;
+		align-items: center;
+	}
+
+	&__image {
+		display: block;
+		width: 280px;
+		max-width: 100%;
+		height: auto;
+	}
+
+	&__form {
+		display: grid;
+		grid-template-columns: repeat(2, minmax(0, 1fr));
+		gap: 32px 24px;
+		padding: 40px 24px 24px;
+		background: $white;
+		border-radius: 12px;
+	}
+
+	&__form--item {
+		display: flex;
+		flex-direction: column;
+		justify-content: flex-end;
+		gap: 8px;
+		min-width: 0;
+		padding-bottom: 8px;
+		border-bottom: 1px solid #d0d5dd;
+	}
+
+	&__form--label {
+		font-size: 13px;
+		color: #667085;
+	}
+
+	&__form--tel {
+		display: flex;
+		align-items: center;
+		gap: 8px;
+
+		& img {
+			width: 16px;
+			flex-shrink: 0;
+		}
+	}
+
+	&__form--input {
+		width: 100%;
+		min-width: 0;
+		font-family: inherit;
+		font-size: 16px;
+		color: $dark;
+		border: none;
+		outline: none;
+		background: transparent;
+
+		&::placeholder {
+			color: $dark;
+			opacity: 1;
+		}
+	}
+
+	&__form--email {
+		grid-column: 1 / -1;
+	}
+
+	&__form--button {
+		grid-column: 1 / -1;
+		justify-self: end;
+		padding: 12px 24px;
+		font-family: inherit;
+		font-size: 14px;
+		font-weight: 500;
+		color: $white;
+		background: $blue;
+		border: none;
+		border-radius: 8px;
+		cursor: pointer;
+	}
+}
+
+/* ========================= Адаптив ================================ */
+
+@media (max-width: 1000px) {
+	.book {
+		padding: 80px 0;
+		background: #2a61ec;
+
+		&__inner {
+			column-gap: 40px;
+			row-gap: 48px;
+		}
+
+		&__title {
+			grid-column: 1 / -1;
+			max-width: 500px;
+			font-size: 28px;
+		}
+
+		&__picture {
+			grid-column: 2;
+			grid-row: 2;
+		}
+
+		&__image {
+			width: 240px;
+		}
+
+		&__form {
+			grid-column: 1;
+			grid-row: 2;
+			grid-template-columns: 1fr;
+			gap: 48px;
+			padding: 48px 32px 36px;
+		}
+
+		&__form--button {
+			justify-self: start;
+		}
+	}
+}
+
+@media (max-width: 600px) {
+	.book {
+		padding: 48px 0;
+
+		&__inner {
+			grid-template-columns: 1fr;
+			gap: 32px;
+			max-width: 340px;
+			margin: 0 auto;
+		}
+
+		&__title {
+			grid-column: 1;
+			grid-row: 1;
+		}
+
+		&__picture {
+			grid-column: 1;
+			grid-row: 2;
+		}
+
+		&__image {
+			width: 140px;
+		}
+
+		&__form {
+			grid-column: 1;
+			grid-row: 3;
+			padding: 48px 32px 36px;
+		}
+	}
+}
+
+@media (max-width: 425px) {
+	.book {
+		&__form {
+			padding: 48px 24px 36px;
+		}
+
+		&__form--button {
+			max-width: 100%;
+			padding: 12px 20px;
+		}
+	}
+}
