@@ -29,8 +29,6 @@ faqItems.forEach((item) => {
 	const question = item.querySelector(".faq__question");
 
 	question.addEventListener("click", () => {
-		const isActive = item.classList.toggle("active");
-
-		question.setAttribute("aria-expanded", isActive);
+		item.classList.toggle("active");
 	});
 });
