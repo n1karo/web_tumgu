@@ -940,7 +940,7 @@
 /* ========================= discuss ================================ */
 .discuss {
   padding: 80px 0;
-  background: #2a61ec url("../img/discuss/background.jpg") center/cover no-repeat;
+  background: #2a61ec;
 }
 .discuss__inner {
   display: flex;
@@ -1377,7 +1377,7 @@
 /* ========================= book ================================ */
 .book {
   padding: 40px 0;
-  background: #285cec url("../img/discuss/background.jpg") center/cover no-repeat;
+  background: #285cec;
 }
 .book__inner {
   display: grid;
