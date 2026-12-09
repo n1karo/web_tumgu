@@ -20,8 +20,3 @@ menu.querySelectorAll("a").forEach((link) => {
 	link.addEventListener("click", closeMenu);
 });
 
-window.addEventListener("resize", () => {
-	if (window.innerWidth > 1000) {
-		closeMenu();
-	}
-});
